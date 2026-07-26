@@ -100,9 +100,3 @@ Skill matching is case-insensitive and supports partial matches, so `React.js` c
 - Notifications for new requests
 - Admin moderation tools
 - Profile photos and university verification
-
-## Resume Bullet Points
-
-1. Built SkillSwap AI, an AI-powered peer learning platform using Next.js, TypeScript, Supabase, PostgreSQL, and OpenAI API to match students based on teachable skills, learning goals, availability, and profile similarity.
-2. Implemented an AI-assisted matching engine that generates profile summaries, explains match compatibility, recommends first-session plans, and creates personalized connection messages.
-3. Designed and deployed a full-stack SaaS-style application with authentication, onboarding, protected dashboards, database-backed user profiles, connection requests, and responsive UI.
